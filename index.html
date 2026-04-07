@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planet Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-layer">
+        <div id="resource-bar">
+            <div id="res-a" style="color:#ff3333;">💧 Fuel: 0</div>
+            <div id="res-b" style="color:#ffee00;">⚡ Electricity: 0</div>
+            <div id="res-c" style="color:#aaddff;">💎 Metal: 0</div>
+            <div id="res-d" style="color:#44ff88;">☢ Nuclear: 0</div>
+        </div>
+        <button id="respawn-btn" onclick="respawnTestSpot()">🔄 Respawn Fuel</button>
+        <div id="action-bar">
+            <button class="action-btn">A</button>
+            <button class="action-btn">B</button>
+            <button class="action-btn">C</button>
+            <button class="action-btn">D</button>
+            <button class="action-btn">E</button>
+            <button class="action-btn">F</button>
+            <button class="action-btn">G</button>
+            <button class="action-btn">H</button>
+            <button class="action-btn">I</button>
+            <button class="action-btn">J</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/simplex-noise/2.4.0/simplex-noise.min.js"></script>
+
+    <script src="js/globals.js"></script>
+    <script src="js/noise.js"></script>
+    <script src="js/terrain.js"></script>
+    <script src="js/skybox.js"></script>
+    <script src="js/camera.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/unit.js"></script>
+    <script src="js/units_manager.js"></script>
+    <script src="js/resources.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
